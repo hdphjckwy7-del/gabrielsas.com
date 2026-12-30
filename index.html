@@ -98,8 +98,8 @@ body::before{content:"";position:fixed;z-index:4;inset:0 0 auto;height:104px;bac
 
 .hero{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);min-height:min(720px,100vh)}
 .say{padding:124px 40px 48px max(40px,calc((100vw - 1160px)/2));align-self:center}
-h1{font-weight:400;font-size:clamp(36px,4.2vw,62px);line-height:1.14;letter-spacing:-.015em;margin:0 0 32px;text-wrap:balance}
-.who{font-size:33px;font-weight:400;line-height:1.3;margin:8px 0}
+h1{font-weight:400;font-size:clamp(32px,3.7vw,54px);line-height:1.14;letter-spacing:-.015em;margin:34px 0 0;text-wrap:balance}
+.who{font-size:36px;font-weight:400;line-height:1.3;margin:0 0 4px}
 .org{color:var(--soft)}
 /* The photo keeps its own backdrop. It starts below the menu, so the menu never covers the head; its top edge fades into the same grey. */
 .pic{position:relative;overflow:hidden;background:var(--panel)}
@@ -197,7 +197,6 @@ footer{border-top:1px solid var(--line)}
   .hero{display:flex;flex-direction:column-reverse;min-height:0}
   .pic{height:clamp(400px,108vw,560px)}
   .say{padding:36px 24px 0;align-self:stretch}
-  h1{margin:20px 0 28px}
   .page,.foot{margin:0 24px}
   main{gap:68px}
   .rows>li,.kv{grid-template-columns:minmax(0,1fr);gap:1px}
@@ -213,7 +212,7 @@ footer{border-top:1px solid var(--line)}
   body::before,.skip,.bar,.index,.pubtools,.pubcount,main summary::after{display:none}
   .hero{display:flex;min-height:0;justify-content:space-between}.say{padding:0}
   .pic{background:none;flex:none}.pic img{position:static;width:32mm;height:36mm;-webkit-mask:none;mask:none}
-  h1{font-size:18pt;margin-bottom:8pt}.who{font-size:15pt;margin:2pt 0}
+  h1{font-size:15pt;margin:8pt 0 0}.who{font-size:18pt;margin:0 0 2pt}
   .meta,.pubs li,table,.stats dt,summary h3{font-size:10pt;line-height:1.4}main summary h3{font-weight:600}
   .stats dd{font-size:16pt}.stats div{padding-top:10pt}.stats small,.asof,.n,.tag,.src{font-size:8.5pt}
   .rows>li,.kv{grid-template-columns:38mm minmax(0,1fr);gap:0 4mm}.what,.pubs li,section>p,.lead p,.in>p{max-width:none}
@@ -241,7 +240,7 @@ footer{border-top:1px solid var(--line)}
 @media(max-width:1230px){.home{margin:0 40px}}
 @media screen and (max-width:940px){.two{grid-template-columns:minmax(0,1fr);gap:60px;margin-top:60px}.inner .page{padding-top:120px}}
 @media screen and (max-width:760px){.home{margin:0 24px;padding:44px 0 72px}.intro{font-size:17px}.col li a{display:inline-block;padding:4px 0}}
-@media print{.home{display:none}.off{display:revert!important}.hero.off{display:flex!important}.home.off{display:none!important}#areas,#areas.off,.areanote{display:none!important}}
+@media print{.inner .page{padding-top:18pt}.home{display:none}.off{display:revert!important}.hero.off{display:flex!important}.home.off{display:none!important}#areas,#areas.off,.areanote{display:none!important}}
 </style></head><body>
 <a class="skip" href="#home">Skip to content</a>
 <nav class="bar" aria-label="Main">
@@ -251,10 +250,10 @@ footer{border-top:1px solid var(--line)}
 </nav>
 <header class="hero" id="top">
   <div class="say">
-    <h1>Life-cycle engineering of structures and infrastructure</h1>
-    <p class="role">Professor and Head of Subject, Structural Engineering</p>
     <p class="who">Gabriel Sas</p>
+    <p class="role">Professor and Head of Subject, Structural Engineering</p>
     <p class="org">Luleå University of Technology, Sweden · Division of Structural and Fire Engineering</p>
+    <h1>Life-cycle engineering of structures and infrastructure</h1>
   </div>
   <div class="pic"><picture><source type="image/webp" srcset="portrait-1000.webp 1000w, portrait-2000.webp 2000w" sizes="(max-width:760px) 600px, 1080px"><img src="photo.jpg" alt="Portrait of Gabriel Sas" width="1600" height="1067" fetchpriority="high"></picture></div>
 </header>
