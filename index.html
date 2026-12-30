@@ -223,12 +223,31 @@ footer{border-top:1px solid var(--line)}
   main summary{padding:8pt 0 4pt;break-after:avoid}main details{border:0}.in{padding:0 0 6pt}
   .rows>li,.pubs li,tr{break-inside:avoid;padding-block:4pt}
 }
+
+.off{display:none!important}
+.links a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.home{max-width:1160px;margin:0 auto;padding:84px 0 100px}
+.intro{max-width:62ch;font-size:19px}.intro p+p{margin-top:14px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px;margin-top:84px}
+.col h2{font-size:29px;margin-bottom:26px}.col li{padding:0 0 22px}.col li a{text-decoration:none}.col li a:hover{text-decoration:underline}
+.col .meta{font-size:14px;line-height:1.5;margin-top:3px}
+.kick{font-size:14px;color:var(--soft);line-height:1.5;margin-bottom:2px}
+.areas li,.arealist li{border-top:1px solid var(--line);padding:16px 0}.areas li a,.arealist li a{font-size:19px;line-height:1.4}
+.areas ul{margin-bottom:22px;border-bottom:1px solid var(--line)}
+.arealist{margin-top:26px;border-bottom:1px solid var(--line)}.arealist li{display:flex;justify-content:space-between;align-items:baseline;gap:20px}.arealist .meta{white-space:nowrap;flex:none}
+.more{display:inline-block;margin:6px 20px 0 0;padding:8px 0;font-weight:500}
+.areanote:not([hidden]){margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}.areanote b{font-weight:600}.clear{border:1px solid var(--ink);background:none;border-radius:4px;min-height:44px;padding:0 14px}
+.inner .page{padding-top:160px}
+@media(max-width:1230px){.home{margin:0 40px}}
+@media screen and (max-width:940px){.three{grid-template-columns:minmax(0,1fr);gap:60px;margin-top:60px}.inner .page{padding-top:120px}}
+@media screen and (max-width:760px){.home{margin:0 24px;padding:44px 0 72px}.intro{font-size:17px}.col li a{display:inline-block;padding:4px 0}}
+@media print{.home{display:none}.off{display:revert!important}.hero.off{display:flex!important}.home.off{display:none!important}#areas,#areas.off,.areanote{display:none!important}}
 </style></head><body>
-<a class="skip" href="#profile">Skip to content</a>
+<a class="skip" href="#home">Skip to content</a>
 <nav class="bar" aria-label="Main">
   <a class="name" href="#top">Gabriel Sas</a>
-  <div class="links"><a href="#profile">Profile</a><a href="#funding">Research</a><a href="#publications">Publications</a><a href="#contact">Contact</a></div>
-  <details class="menu"><summary>Menu</summary><div><ul><li><a href="#profile">Profile</a></li><li><a href="#employment">Employment</a></li><li><a href="#education">Education</a></li><li><a href="#awards">Awards and scholarships</a></li><li><a href="#funding">Research funding</a></li><li><a href="#supervision-teaching">Supervision and teaching</a></li><li><a href="#academic">Academic activities</a></li><li><a href="#leadership">Leadership</a></li><li><a href="#consulting">Consulting and engineering practice</a></li><li><a href="#publications">Publications</a></li><li><a href="#contact">Contact</a></li></ul><button type="button" class="all">Open all lists</button></div></details>
+  <div class="links"><a href="#top" data-nav="home">Home</a><a href="#areas" data-nav="research">Research</a><a href="#supervision-teaching" data-nav="teaching">Teaching</a><a href="#publications" data-nav="publications">Publications</a><a href="#profile" data-nav="cv">CV</a><a href="#contact">Contact</a></div>
+  <details class="menu"><summary>Menu</summary><div><ul><li><a href="#top">Home</a></li><li data-view="cv"><a href="#profile">Profile</a></li><li data-view="cv"><a href="#employment">Employment</a></li><li data-view="cv"><a href="#education">Education</a></li><li data-view="cv"><a href="#awards">Awards and scholarships</a></li><li data-view="research"><a href="#areas">Research areas</a></li><li data-view="research"><a href="#funding">Research funding</a></li><li data-view="teaching"><a href="#supervision-teaching">Supervision and teaching</a></li><li data-view="cv"><a href="#academic">Academic activities</a></li><li data-view="cv"><a href="#leadership">Leadership</a></li><li data-view="cv"><a href="#consulting">Consulting and engineering practice</a></li><li data-view="publications"><a href="#publications">Publications</a></li><li><a href="#contact">Contact</a></li></ul><button type="button" class="all">Open all lists</button></div></details>
 </nav>
 <header class="hero" id="top">
   <div class="say">
@@ -239,11 +258,17 @@ footer{border-top:1px solid var(--line)}
   </div>
   <div class="pic"><picture><source type="image/webp" srcset="portrait-1000.webp 1000w, portrait-2000.webp 2000w" sizes="(max-width:760px) 600px, 1080px"><img src="photo.jpg" alt="Portrait of Gabriel Sas" width="1600" height="1067" fetchpriority="high"></picture></div>
 </header>
+<div class="home" id="home"><div class="intro"><p>Gabriel Sas is Professor and Head of Subject in Structural Engineering at Luleå University of Technology (LTU), Sweden. He joined LTU as a chaired professor in 2020. His research is about life-cycle engineering of existing structures, mainly bridges and dams, with emphasis on strengthening, assessment and monitoring.</p><p><a href="#profile">Read the full profile</a></p></div>
+<div class="three">
+<div class="col"><h2>News</h2><ul><li><p class="kick">3 November 2026 · In the media</p><a href="https://www.ltu.se/en/latest-news/news/news-archive/2026-11-03-the-2026-nordea-scientific-prize-goes-to-gabriel-sas">The 2026 Nordea Scientific Prize goes to Gabriel Sas</a></li><li><p class="kick">14 October 2026 · Lecture</p><a href="#talks">Engineering the Future Through Sustainable Structural Engineering</a><p class=meta>China–Sweden International Exchange Programme in Civil Engineering, School of Civil Engineering, Southeast University</p></li><li><p class="kick">2 October 2026 · PhD defence</p><a href="#supervision">Dong Wang</a><p class=meta>Biochar for the Development of Low-Carbon Concrete</p></li><li><p class="kick">12 May 2026 · PhD defence</p><a href="#supervision">Dongyun Liu</a><p class=meta>Improved characterization of aerodynamic loads and dynamic behavior of railway noise barriers</p></li><li><p class="kick">12 February 2026 · PhD defence</p><a href="#supervision">Silvia Sarmiento</a><p class=meta>Remaining service life estimation of existing concrete bridges through probabilistic and reliability analyses</p></li><li><p class="kick">10 February 2026 · PhD defence</p><a href="#supervision">Adrian Ulfberg</a><p class=meta>Reliability-based assessment of concrete dams considering combined sliding and overturning</p></li></ul><a class="more" href="#media">All media</a><a class="more" href="#talks">All lectures</a></div>
+<div class="col areas"><h2>Research areas</h2><ul><li><a href="#publications" data-area="b">Assessment, testing and monitoring of bridges</a><p class="meta">76 publications</p></li><li><a href="#publications" data-area="s">Strengthening with fibre composites</a><p class="meta">63 publications</p></li><li><a href="#publications" data-area="m">Molecular-scale simulation of materials</a><p class="meta">42 publications</p></li><li><a href="#publications" data-area="d">Stability of concrete dams</a><p class="meta">15 publications</p></li><li><a href="#publications" data-area="n">Railway noise barriers</a><p class="meta">12 publications</p></li></ul><a class="more" href="#areas">More on the research</a></div>
+<div class="col"><h2>Selected publications</h2><ul><li><p class="kick">Sarmiento SJ et al. · 2025</p><a href="https://doi.org/10.1080/15732479.2025.2571887">Time-dependent reliability of a prestressed concrete bridge incorporating residual prestress and material properties updates for service limit state assessment</a><p class="meta">Structure and Infrastructure Engineering</p></li><li><p class="kick">Ulfberg A et al. · 2027</p><a href="https://doi.org/10.1016/j.ress.2026.113175">Reliability and sensitivity analysis of global failure modes of concrete buttress dam monoliths</a><p class="meta">Reliability Engineering &amp; System Safety</p></li><li><p class="kick">Liu D et al. · 2026</p><a href="https://doi.org/10.1016/j.engstruct.2025.121812">Machine learning-driven investigation of environmental effects on dynamic behavior of railway noise barriers based on long-term field test</a><p class="meta">Engineering structures</p></li><li><p class="kick">Jiang B et al. · 2025</p><a href="https://doi.org/10.1016/j.conbuildmat.2025.142940">Effects of temperature and humidity on the bonding performance of geopolymers used as concrete repair agents: A molecular dynamics study</a><p class="meta">Construction and Building Materials</p></li><li><p class="kick">Gonzalez-Libreros J et al. · 2017</p><a href="https://doi.org/10.1016/j.conbuildmat.2017.05.128">State of research on shear strengthening of RC beams with FRCM composites</a><p class="meta">Construction and Building Materials</p></li><li><p class="kick">Sas G et al. · 2009</p><a href="https://doi.org/10.1061/(ASCE)CC.1943-5614.0000045">Are available models reliable for predicting the FRP contribution to the shear resistance of RC beams?</a><p class="meta">Journal of composites for construction</p></li></ul><a class="more" href="#publications">All 261 publications</a></div>
+</div></div>
 <div class="page">
-  <nav class="index" aria-label="Index"><p>Index</p><ul><li><a href="#top">Top</a></li><li><a href="#profile">Profile</a></li><li><a href="#employment">Employment</a></li><li><a href="#education">Education</a></li><li><a href="#awards">Awards and scholarships</a></li><li><a href="#funding">Research funding</a></li><li><a href="#supervision-teaching">Supervision and teaching</a></li><li><a href="#academic">Academic activities</a></li><li><a href="#leadership">Leadership</a></li><li><a href="#consulting">Consulting and engineering practice</a></li><li><a href="#publications">Publications</a></li><li><a href="#contact">Contact</a></li></ul>
+  <nav class="index" aria-label="Index"><p>Index</p><ul><li data-view="cv"><a href="#profile">Profile</a></li><li data-view="cv"><a href="#employment">Employment</a></li><li data-view="cv"><a href="#education">Education</a></li><li data-view="cv"><a href="#awards">Awards and scholarships</a></li><li data-view="research"><a href="#areas">Research areas</a></li><li data-view="research"><a href="#funding">Research funding</a></li><li data-view="teaching"><a href="#supervision-teaching">Supervision and teaching</a></li><li data-view="cv"><a href="#academic">Academic activities</a></li><li data-view="cv"><a href="#leadership">Leadership</a></li><li data-view="cv"><a href="#consulting">Consulting and engineering practice</a></li><li data-view="publications"><a href="#publications">Publications</a></li><li><a href="#contact">Contact</a></li></ul>
   <button type="button" class="all">Open all lists</button></nav>
   <main>
-<section id="profile"><h2>Profile</h2>
+<section id="profile" data-view="cv"><h2>Profile</h2>
 <div class="lead"><p>Gabriel Sas is Professor and Head of Subject in Structural Engineering at Luleå University of Technology (LTU), Sweden. He joined LTU as a chaired professor in 2020. His research is about life-cycle engineering of existing structures, mainly bridges and dams, with emphasis on strengthening, assessment and monitoring. At different stages of his career he has worked on strengthening of concrete structures, non-destructive testing and structural health monitoring, numerical simulation and, in recent years, the behaviour of cementitious materials at the molecular level.</p><p>He has led research projects funded by Swedish and Norwegian agencies on concrete bridges, dams and buildings, and has taken part in EU-funded research projects. His work includes proof-loading methods for road and railway bridges and stability assessment of concrete dams. From 2011 to 2019 he was a full-time research scientist at SINTEF in Narvik, Norway.</p><p>He received LTU&#x27;s Pedagogical Prize in 2018, the IABMAS Junior Prize in 2022 and the Nordea Scientific Prize in 2026. He is Founding President of IABMAS Sweden.</p></div><dl class="kv"><dt>Expertise</dt><dd>Structural engineering, assessment and strengthening of concrete structures, structural health monitoring, finite element analysis, design of experiments, non-destructive tests, material and structural testing.</dd><dt>Competences</dt><dd>Academic and R&amp;D leadership (Maxwell Leadership certified member), project and organizational management, teaching, supervision, research funding acquisition.</dd></dl>
 <dl class="stats">
         <div><dt>Google Scholar h-index</dt><dd>34<small>3,624 citations</small></dd></div>
@@ -254,7 +279,7 @@ footer{border-top:1px solid var(--line)}
         <div><dt>Publications (DiVA)</dt><dd>261<small>as of 30 December 2026</small></dd></div>
       </dl>
       <p class="asof">Google Scholar figures retrieved 4 October 2026. Scopus and Web of Science figures retrieved 26 May 2026. Page updated <span id="updated">30 December 2026</span>.</p></section>
-<section id="employment"><h2>Employment</h2>
+<section id="employment" data-view="cv"><h2>Employment</h2>
 <ul class="rows">
   <li><div class="when">2020 – present</div><div class="what"><strong>Professor and Head of Subject, Structural Engineering, 100%</strong><div class="meta">Luleå University of Technology, Division of Structural and Fire Engineering, Luleå, Sweden</div><div class="meta">Head of Subject (ämnesföreträdare) for Structural Engineering. Quality assurance of research and education, laboratory safety, budget and resource allocation, recruitment, salary setting, career development, teaching and supervision.</div></div></li>
   <li><div class="when">2020 – 2022</div><div class="what"><strong>Research Scientist, 10%</strong><div class="meta">SINTEF, Department of Infrastructure, Materials and Structures, Narvik, Norway</div></div></li>
@@ -266,7 +291,7 @@ footer{border-top:1px solid var(--line)}
   <li><div class="when">2006 – 2011</div><div class="what"><strong>PhD student</strong><div class="meta">Luleå University of Technology, Luleå, Sweden</div></div></li>
   <li><div class="when">2005 – 2006</div><div class="what"><strong>PhD student</strong><div class="meta">Politehnica University of Timișoara, Romania</div></div></li>
 </ul></section>
-<section id="education"><h2>Education</h2>
+<section id="education" data-view="cv"><h2>Education</h2>
 <ul class="rows">
   <li><div class="when">2018</div><div class="what"><strong>Docent in Structural Engineering</strong><div class="meta">Luleå University of Technology, Sweden</div><div class="meta">Assessment methods for concrete dams and concrete bridges.</div></div></li>
   <li><div class="when">2011</div><div class="what"><strong>PhD in Structural Engineering</strong><div class="meta">Luleå University of Technology, Sweden</div><div class="meta">Thesis: FRP shear strengthening of reinforced concrete beams.</div></div></li>
@@ -280,7 +305,7 @@ footer{border-top:1px solid var(--line)}
   <li><div class="when">2018</div><div class="what">LTU&#x27;s pedagogical courses, 7.5 ECTS <span class="tag">Completed</span></div></li>
   <li><div class="when">2018</div><div class="what">LTU&#x27;s research supervision course, 3 ECTS <span class="tag">Completed</span></div></li>
 </ul></div></details></section>
-<section id="awards"><h2>Awards and scholarships</h2>
+<section id="awards" data-view="cv"><h2>Awards and scholarships</h2>
 <ul class="rows">
   <li><div class="when">2026</div><div class="what"><strong>Nordea Scientific Prize 2026</strong><div class="meta">Swedish: Nordeas vetenskapliga pris. 100 000 SEK, from Nordeas Norrlandsstiftelse, for researchers at LTU. For building a research environment of high scientific quality in close collaboration with industry and the public sector, and for work on condition assessment, strengthening and life extension of structures. Announced 3 November 2026. <a href="https://www.ltu.se/en/latest-news/news/news-archive/2026-11-03-the-2026-nordea-scientific-prize-goes-to-gabriel-sas">LTU news</a></div></div></li>
   <li><div class="when">2022</div><div class="what"><strong>IABMAS Junior Prize</strong><div class="meta">IABMAS 2022 conference, Barcelona. In recognition of contributions to bridge strengthening and safety.</div></div></li>
@@ -291,7 +316,9 @@ footer{border-top:1px solid var(--line)}
   <li><div class="when">2009</div><div class="what"><strong>J. Gust. Richert foundation grant</strong><div class="meta">150 000 SEK for the project Strengthening of reinforced concrete walls with fiber reinforced polymer material. Stiftelsen för teknisk vetenskaplig forskning till minne av J. Gust. Richert, administered by Sweco.</div></div></li>
   <li><div class="when">2009</div><div class="what"><strong>Seth M. Kempes stipendiefond scholarship</strong><div class="meta">30 000 SEK for thematic visits within the research area.</div></div></li>
 </ul></div></details></section>
-<section id="funding"><h2>Research funding</h2>
+<section id="areas" data-view="research"><h2>Research areas</h2>
+<p>His research is about life-cycle engineering of existing structures, mainly bridges and dams, with emphasis on strengthening, assessment and monitoring.</p><ul class="arealist"><li><a href="#publications" data-area="b">Assessment, testing and monitoring of bridges</a><p class="meta">76 publications</p></li><li><a href="#publications" data-area="s">Strengthening with fibre composites</a><p class="meta">63 publications</p></li><li><a href="#publications" data-area="m">Molecular-scale simulation of materials</a><p class="meta">42 publications</p></li><li><a href="#publications" data-area="d">Stability of concrete dams</a><p class="meta">15 publications</p></li><li><a href="#publications" data-area="n">Railway noise barriers</a><p class="meta">12 publications</p></li></ul><p class="asof">Choose an area to see its publications. Sorted by title; smaller areas are not shown.</p></section>
+<section id="funding" data-view="research"><h2>Research funding</h2>
 <p>Approved research grants from applications he took part in, listed below and added up per currency: about 115 MSEK (about 112 MSEK since 2020). In addition, 16.8 MNOK (Norwegian projects, 2012–2019) and €0.55 M (EU projects). Most of the projects build on each other and follow research ideas he initiated or co-developed. Colleagues are main applicants for several of them. Each amount is as stated for its project: for some projects it is LTU&#x27;s share, for others the whole project budget. In four projects LTU is itself one of the listed funders. Main funders: Formas, Vinnova, Trafikverket, LKAB, Energimyndigheten, Tillväxtverket, EU Interreg, The Research Council of Norway.</p><dl class="kv"><dt>Roles</dt><dd>Research leader: research question, contact with problem owner and partners, proposal writing, dissemination. Project manager: planning, follow-up, reporting. Project member: work on tasks, reporting.</dd></dl>
 <details><summary><h3>Research grants</h3><span class="n">36</span></summary><div class="in"><ul class="rows">
   <li><div class="when">2026-05 – 2028-04</div><div class="what"><strong>Climate-resilient railway bridges: From long-term monitoring to adaptive management</strong><div class="meta"><b>Formas</b> · Postdoc · 4 000 000 SEK</div><div class="meta">Role: Originator of the project idea, project member. Main applicant: Chao Wang. Partners: Trafikverket</div></div></li>
@@ -342,7 +369,7 @@ footer{border-top:1px solid var(--line)}
   <li><div class="when">2019</div><div class="what"><strong>Graph-theoretic representations for implementing LTU&#x27;s pedagogical idea</strong><div class="meta">200 000 SEK, Pedagogisk Utvecklingsfond, 11th edition. With two other LTU departments and a researcher at NTNU. Role: project member.</div></div></li>
   <li><div class="when">2018</div><div class="what"><strong>Redesign of lectures to stimulate active learning based on the flipped classroom approach (Concrete Structures course)</strong><div class="meta">200 000 SEK, Pedagogisk Utvecklingsfond, 10th edition. Role: project leader.</div></div></li>
 </ul></div></details></section>
-<section id="supervision-teaching"><h2>Supervision and teaching</h2>
+<section id="supervision-teaching" data-view="teaching"><h2>Supervision and teaching</h2>
 <div class="sub" id="supervision"><details><summary><h3>Completed PhD projects</h3><span class="n">8</span></summary><div class="in"><ul class="rows">
   <li><div class="when">2026</div><div class="what"><strong>Dong Wang</strong>. Biochar for the Development of Low-Carbon Concrete.<div class="meta">LTU, enrolled 2023-07, defended 2 October 2026. Main supervisor for about the first year, then assistant supervisor when Oisik Das took over as main supervisor.</div></div></li>
   <li><div class="when">2026</div><div class="what"><strong>Dongyun Liu</strong>. Improved characterization of aerodynamic loads and dynamic behavior of railway noise barriers.<div class="meta">LTU, enrolled 2021-12, defended 12 May 2026. Main supervisor.</div></div></li>
@@ -379,7 +406,7 @@ footer{border-top:1px solid var(--line)}
   <li><div class="when">2026</div><div class="what"><strong>MOOC: An overview of the changes in 2nd generation of Eurocode 2</strong><div class="meta">Free online self-study course, about 4–5 hours in 3 modules, in English. Introduces EN 1992-1-1:2023 for engineers, students and teachers. Role: course developer.</div><div class="meta"><a href="https://www.ltu.se/en/education/skills-development-for-professionals/search-moocs/mooc-an-overview-of-the-changes-in-2nd-generation-of-eurocode-2">Course page at LTU</a></div></div></li>
 </ul></div></details>
 <details><summary><h3>Course development</h3></summary><div class="in"><ul class="plain"><li>Created the study guide for the Concrete Structures course.</li><li>Updated course material and literature to reflect changes in codes and new design procedures.</li><li>Redesigned assignments and examples to give more applied practical experience.</li><li>Implemented the flipped classroom concept and created video lectures.</li></ul></div></details></div></section>
-<section id="academic"><h2>Academic activities</h2>
+<section id="academic" data-view="cv"><h2>Academic activities</h2>
 <div class="sub" id="talks"><details><summary><h3>Talk abstract: How can structural engineers contribute to sustainability?</h3></summary><div class="in"><div class="lead"><p>Today the world builds at an unprecedented pace. The buildings and construction sector is responsible for about 37 per cent of the world’s energy and process-related CO2 emissions. For a sustainable development we need to keep the 1.5-degree target. We must reduce this number drastically by 2030. Gabriel Sas, Chaired Professor of Structural Engineering at Luleå University of Technology, argues that we can do this in two ways. One, by keeping existing structures in service as long as possible, and two by making new structures that are recyclable or have a very long life span without maintenance.</p><p>Gabriel will discuss how the structural engineer’s role becomes crucial in promoting sustainability through a new concept called sustainable-conscious structural design.</p><p class="meta">Abstract of the talk given in 2021–2022, see the list below. The emissions figure is updated to UNEP's Global Status Report for Buildings and Construction (2024), and the language is lightly corrected.</p></div></div></details>
 <details><summary><h3>Keynote and invited lectures</h3><span class="n">11</span></summary><div class="in"><ul class="rows">
   <li><div class="when">2026-10</div><div class="what"><strong>Engineering the Future Through Sustainable Structural Engineering</strong> <span class="tag">Invited speaker</span><div class="meta"><b>China–Sweden International Exchange Programme in Civil Engineering, School of Civil Engineering, Southeast University</b>. Nanjing, China, 14 October 2026. Part of the exchange programme he co-organised.</div><div class="meta">150–200 participants: students and staff from Southeast University and delegates from industry.</div></div></li>
@@ -466,7 +493,7 @@ footer{border-top:1px solid var(--line)}
   <li><div class="when">Before 2017</div><div class="what"><strong>Stable Dams project website</strong> <span class="tag">News</span><div class="meta">Four news articles on the Stable Dams project website, which he administered.</div></div></li>
 </ul></div></details></div>
 <div class="sub" id="network"><details><summary><h3>Network and collaboration</h3><span class="n">17</span></summary><div class="in"><p>Collaborations include:</p><ul class="cols"><li>Politecnico di Milano: Prof. Fabio Biondini</li><li>University College Dublin: Prof. Eugene O&#x27;Brien</li><li>Trinity College Dublin: Prof. Alan O&#x27;Connor</li><li>TU Delft: Assoc. Prof. Eva Lantsoght</li><li>University of Central Florida: Prof. Necati Catbas</li><li>Politehnica University of Timișoara: Prof. Tamás Nagy-György</li><li>University of Minho: Prof. Joaquim Barros, Assoc. Prof. José Matos</li><li>Aarhus University: Dr. Jacob Schmidt</li><li>University of Padova: Prof. Carlo Pellegrino</li><li>Southeast University, China: Prof. Yongming Tu, Prof. Tong Guo, Prof. Tianyu Xie</li><li>Waseda University, Japan: Prof. Mitsuyoshi Akiyama</li><li>KTH: Prof. Fredrik Johansson, Adj. Prof. Erik Nordström, Prof. Anders Ansell</li><li>NTNU: Prof. Leif Lia</li><li>University of Sheffield: Senior Lecturer Maurizio Guadagnini</li><li>Ghent University: Prof. Stijn Matthys</li><li>Missouri University of Science and Technology: Assoc. Prof. Lesley Sneed</li><li>University of Luxembourg: Assoc. Prof. Numa Bertola</li></ul></div></details><details><summary><h3>Stakeholders in Scandinavia</h3></summary><div class="in"><dl class="kv"><dt>Dam owners and stakeholders</dt><dd>Vattenfall, Uniper, SVC, Statkraft Energi AS, Nordkraft, Agder Energi, Sira-Kvina. Basis for the projects Stable Dams, Safe Dams 1 and Safe Dams 2.</dd><dt>Academia</dt><dd>KTH, Chalmers, Lund, NTNU, UiT, Oulu.</dd><dt>Consultants</dt><dd>Sweco, WSP, AFRY, Ramboll, Multiconsult, Norconsult, Dr. Tech. Olav Olsen AS. Assessment projects of bridges and dams.</dd><dt>NVE, Norway</dt><dd>Decision maker on dam safety regulations in Norway.</dd><dt>LKAB</dt><dd>Safety assessment of the bridges in the unloading harbour station (SILA) in Narvik. Research on the safety of buildings in Kiruna.</dd><dt>Trafikverket, Jernbaneverket and Bane NOR</dt><dd>Safety assessment of existing bridges and snow galleries in Sweden and Norway.</dd></dl></div></details></div></section>
-<section id="leadership"><h2>Leadership</h2>
+<section id="leadership" data-view="cv"><h2>Leadership</h2>
 <details><summary><h3>Results</h3></summary><div class="in"><ul class="plain"><li>As Head of Subject, rebuilt the research subject Structural Engineering within three years. For the whole subject: external research funding from about 17 to 40 MSEK per year (average of the last three years) and PhD students from 3 to 12.</li></ul></div></details>
 <details><summary><h3>Responsibilities</h3></summary><div class="in"><dl class="kv"><dt>Leadership</dt><dd>Strategic planning and vision setting, management of project portfolios, career development and mentorship, industry and academic collaborations, diversity and inclusion.</dd><dt>Administration</dt><dd>Budgeting and resource allocation, recruitment and salary setting, procurement verification, committee work, laboratory and infrastructure management, policy and ethical compliance.</dd><dt>Academic</dt><dd>Research development and funding acquisition, supervision of postdocs, PhD and MSc students, teaching and curriculum development, publishing and outreach.</dd></dl></div></details>
 <details><summary><h3>Reflection</h3></summary><div class="in"><div class="lead"><p>In Sweden, a professor's salary and research are financed to a large extent by external grants. Thus, my role as Head of Subject is closer to leading a research organisation than to doing the research myself. When I present our work abroad, I have sometimes felt like an impostor, presenting results that others in the group produced. Over time, I have understood that this is the core of the role. My task is to identify the problems society needs to solve, to follow where research and funding are moving, and to build the teams and secure the resources that let them work. The research is done by the people in the group, and I make sure their names stand on it.</p><p>I have also realised that what I do best is to identify opportunities. I work well with dynamic problems. Static problems bore me quickly, because I need something that constantly stimulates my curiosity.</p></div></div></details>
@@ -478,18 +505,19 @@ footer{border-top:1px solid var(--line)}
   <li><div class="when">2024 – 2025</div><div class="what">Member of the recruitment committee for the Chair Professor in Solid Mechanics.</div></li>
   <li><div class="when">2024</div><div class="what">Member of the selection committee for the Board of the Technical Faculty.</div></li>
 </ul></div></details><details><summary><h3>Development of LTU</h3></summary><div class="in"><ul class="plain"><li>Initiated and organized three LTU-wide grant writing workshops with the Grants Office.</li><li>Integrated the Technical Acoustics group into Structural Engineering.</li><li>Took responsibility for the Timber Technique Magister Programme, to keep it running and in line with LTU&#x27;s strategy.</li><li>Led cross-departmental proposals to Vinnova and VR (SFO) programmes.</li><li>Gave technical input to the design of the new LTU campus laboratory and vibration-sensitive facilities.</li></ul></div></details></div></section>
-<section id="consulting"><h2>Consulting and engineering practice</h2>
+<section id="consulting" data-view="cv"><h2>Consulting and engineering practice</h2>
 <ul class="rows">
   <li><div class="when">2011 – 2020</div><div class="what"><strong>Assessment of bridges, dams and a power station concrete shaft</strong><div class="meta">At SINTEF Narvik: capacity assessment of nine Norwegian railway bridges with non-linear finite element analysis, verified with field measurements and structural health monitoring. Clients: LKAB and the Norwegian Railway Administration. Stability assessment of concrete gravity and buttress dams for Statkraft, Nordkraft, Agder Energi and NVE.</div></div></li>
   <li><div class="when">2008 – 2011</div><div class="what"><strong>Assessment of reinforced concrete structures and design of FRP strengthening</strong><div class="meta">Own company, GS Consulting. About ten cases, mostly multi-storey reinforced concrete buildings, and the pontoon carrying the Vasa ship at the Vasa Museum in Stockholm. The company was closed in August 2011.</div></div></li>
   <li><div class="when">2004 – 2006</div><div class="what"><strong>Small houses and small multi-level structures</strong><div class="meta">Own practice in Romania. Structural design of about ten family houses in masonry and reinforced concrete, and collaboration on larger multi-storey projects.</div></div></li>
 </ul></section>
-<section id="publications"><h2>Publications</h2>
+<section id="publications" data-view="publications"><h2>Publications</h2>
 <p>261 publications from DiVA: 126 journal articles, 13 review articles, 110 conference papers, 2 books, 1 book chapter, 4 reports, 2 theses and 3 other. 235 are peer reviewed. Two manuscripts are left out because their published versions are listed. Source: <a href="https://ltu.diva-portal.org/smash/person.jsf?pid=authority-person%3A56589">DiVA, Luleå University of Technology</a>, retrieved <span id="diva-date">30 December 2026</span>.</p>
       <div class="pubtools">
         <div class="chips" id="chips" role="group" aria-label="Filter by publication type"></div>
         <input class="search" id="pubsearch" type="search" placeholder="Search title, author, journal, year" aria-label="Search publications">
       </div>
+      <p class="areanote" id="areanote" hidden>Area: <b></b> <button type="button" class="clear">Show all areas</button></p>
       <div class="pubcount" id="pubcount" aria-live="polite"></div>
       <div id="publist"><noscript><p>The publication list needs JavaScript. The same list is in DiVA, linked above.</p></noscript></div></section>
   </main>
@@ -515,7 +543,10 @@ footer{border-top:1px solid var(--line)}
     ['t', 'Theses', 'DL'],
     ['o', 'Other', 'MO']
   ];
-  var state = { g: 'all', q: '' };
+  var AREA = {"2033021":"b","2099077":"b","2051482":"b","2116979":"b","2015992":"b","2117075":"b","2110492":"b","2116434":"b","1989895":"b","2129338":"b","2018303":"b","2006414":"b","1996904":"b","1998807":"b","1955160":"b","2015658":"b","1863598":"b","1889095":"b","1890738":"b","1748976":"b","1859871":"b","1884906":"b","1855606":"b","1866825":"b","1888895":"b","1884913":"b","1787508":"b","1827915":"b","2117813":"b","1941043":"b","1787521":"b","2119690":"b","1732417":"b","1793846":"b","1819409":"b","1787239":"b","1683839":"b","1844713":"b","2129323":"b","1683865":"b","1683527":"b","1736221":"b","1844573":"b","1764542":"b","1844745":"b","1540949":"b","1577623":"b","1600414":"b","1626282":"b","1600925":"b","1600919":"b","1476577":"b","1570812":"b","1305109":"b","1229068":"b","1274144":"b","1108262":"b","1274229":"b","1274148":"b","1149319":"b","1055067":"b","1098807":"b","1073956":"b","988817":"b","1006424":"b","1004781":"b","1013675":"b","1013706":"b","987783":"b","1011178":"b","2129339":"b","1002542":"b","979989":"b","1005104":"b","978959":"b","1012850":"b","2128611":"s","2045371":"s","1987365":"s","1824725":"s","1849493":"s","1942731":"s","1921686":"s","1738344":"s","1827930":"s","1708299":"s","1735928":"s","1249203":"s","1241709":"s","1828557":"s","1140459":"s","1249093":"s","1205360":"s","981960":"s","975613":"s","1155583":"s","1142144":"s","1099086":"s","1083115":"s","2129327":"s","986496":"s","1083097":"s","1083083":"s","989674":"s","1082847":"s","1083094":"s","1098783":"s","983298":"s","1002883":"s","976585":"s","1007389":"s","1003375":"s","988439":"s","1009442":"s","2129330":"s","984946":"s","1003629":"s","983434":"s","983106":"s","978185":"s","1012829":"s","1011346":"s","1007806":"s","978245":"s","989539":"s","1001816":"s","1002988":"s","999039":"s","2129334":"s","978324":"s","1000549":"s","1011509":"s","978614":"s","991656":"s","1001930":"s","1005902":"s","1000470":"s","1000691":"s","1000108":"s","2123495":"m","2079497":"m","2129315":"m","2064190":"m","2091632":"m","2098116":"m","2079404":"m","1943623":"m","2073125":"m","2033503":"m","2128626":"m","2028581":"m","1988069":"m","1927625":"m","1922967":"m","1979156":"m","1956152":"m","2009051":"m","1947643":"m","1934918":"m","1964743":"m","2008334":"m","1830956":"m","1786717":"m","1881640":"m","1905574":"m","1898282":"m","1839234":"m","1744486":"m","1787534":"m","1736092":"m","1681189":"m","1786878":"m","1766707":"m","1755841":"m","1706754":"m","1704964":"m","1623138":"m","1623674":"m","1729075":"m","1573889":"m","1557951":"m","2093063":"d","2016087":"d","2006449":"d","1867419":"d","1751169":"d","1751175":"d","1718110":"d","1605905":"d","1599275":"d","2129319":"d","2129324":"d","2129328":"d","2129329":"d","2129331":"d","2016091":"d","2129321":"n","1949287":"n","2044691":"n","2044678":"n","2017588":"n","1943639":"n","1884905":"n","1802321":"n","1802328":"n","1765650":"n","1787514":"n","2044684":"n"}, NAMES = {"b": "Assessment, testing and monitoring of bridges", "s": "Strengthening with fibre composites", "m": "Molecular-scale simulation of materials", "d": "Stability of concrete dams", "n": "Railway noise barriers"}, areaNote = document.getElementById('areanote');
+  var state = { g: 'all', q: '', a: '' };
+  window.pickArea = function (a) { state.a = a; areaNote.hidden = !a; areaNote.firstElementChild.textContent = NAMES[a] || ''; render(); };
+  areaNote.lastElementChild.addEventListener('click', function () { window.pickArea(''); });
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function authors(a) { return esc(a).replace(/(^|, )(… )?Sas G(?=,|$)/g, function (m, pre, dots) { return pre + (dots || '') + '<span class="me">Sas G</span>'; }); }
   function cite(r) {
@@ -543,6 +574,7 @@ footer{border-top:1px solid var(--line)}
   function match(r) {
     var g = GROUPS.filter(function (x) { return x[0] === state.g; })[0];
     if (g[2] && g[2].indexOf(r[2]) < 0) return false;
+    if (state.a && AREA[r[0]] !== state.a) return false;
     if (!state.q) return true;
     var hay = (r[1] + ' ' + r[4] + ' ' + r[6] + ' ' + r[7] + ' ' + r[14]).toLowerCase();
     return state.q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; });
@@ -553,7 +585,7 @@ footer{border-top:1px solid var(--line)}
     order.sort(function (a, b) { if (a === 'Manuscripts') return 1; if (b === 'Manuscripts') return -1; return b - a; });
     var html = '';
     order.forEach(function (y, i) {
-      html += '<details' + (i < 1 || state.q || state.g !== 'all' ? ' open' : '') + '><summary><h3>' + y + '</h3><span class="n">' + byYear[y].length + '</span></summary><ul class="pubs in">';
+      html += '<details' + (i < 1 || state.q || state.a || state.g !== 'all' ? ' open' : '') + '><summary><h3>' + y + '</h3><span class="n">' + byYear[y].length + '</span></summary><ul class="pubs in">';
       byYear[y].forEach(function (r) { html += '<li>' + cite(r) + '</li>'; });
       html += '</ul></details>';
     });
@@ -577,6 +609,32 @@ footer{border-top:1px solid var(--line)}
   document.getElementById('pubsearch').addEventListener('input', function (e) { state.q = e.target.value.trim(); render(); });
   render();
 })();</script>
+<script>
+{ // Shows one subject at a time. Without JavaScript, and on paper, everything is on one page.
+  const views = [...document.querySelectorAll('[data-view]')], front = document.querySelectorAll('.hero,.home');
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  let ready = false;
+  const go = () => {
+    const id = location.hash.slice(1), el = id ? document.getElementById(id) : null;
+    if (id === 'contact' && ready) { el.scrollIntoView(); return; }
+    ready = true;
+    const v = el?.closest('[data-view]')?.dataset.view || 'home';
+    views.forEach(x => x.classList.toggle('off', x.dataset.view !== v));
+    front.forEach(x => x.classList.toggle('off', v !== 'home'));
+    document.querySelector('.page').classList.toggle('off', v === 'home');
+    document.body.classList.toggle('inner', v !== 'home');
+    document.querySelectorAll('[data-nav]').forEach(a => a.dataset.nav === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    const first = el && document.querySelector(`main [data-view="${v}"]`) === el;
+    if (id !== 'contact' && (v === 'home' || first)) scrollTo({ top: 0, behavior: 'instant' }); else el.scrollIntoView({ behavior: 'instant' });
+  };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    if (a.hash === '#publications') window.pickArea(a.dataset.area || '');
+    if (a.hash === location.hash) go();
+  });
+  addEventListener('hashchange', go); go();
+}
+</script>
 <script>
 {
   const main = document.querySelector('main'), menu = document.querySelector('.menu'), buttons = document.querySelectorAll('.all');
