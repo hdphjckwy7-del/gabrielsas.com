@@ -46,7 +46,7 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* White page, near-black type, thin large headings with a short rule, folded lists. Light only, like the page that inspired it. */
-:root{color-scheme:light;--ink:#1c1c1c;--soft:#5f5f5f;--line:#dedede;--panel:#dcdde1}
+:root{color-scheme:light;--ink:#1c1c1c;--soft:#5f5f5f;--line:#dedede;--panel:linear-gradient(90deg,#c9cacc,#d7d8da 50%,#d3d4d6)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:120px}
 ::selection{background:var(--ink);color:#fff}
@@ -85,8 +85,9 @@ h1{font-weight:500;font-size:clamp(32px,3.7vw,54px);line-height:1.26;letter-spac
 .org{color:var(--soft)}
 .btn{display:inline-block;margin-top:28px;background:var(--ink);color:#fff;text-decoration:none;padding:15px 34px;border-radius:4px;font-weight:500}
 .btn:hover{background:#444}
-.pic{background:var(--panel);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
-.pic img{display:block;width:min(88%,500px);height:auto;-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+/* The photo keeps its own backdrop. It starts below the menu, so the menu never covers the head; its top edge fades into the same grey. */
+.pic{position:relative;overflow:hidden;background:var(--panel)}
+.pic img{position:absolute;left:0;top:60px;width:100%;height:calc(100% - 60px);object-fit:cover;object-position:70% 0;-webkit-mask:linear-gradient(transparent,#000 50px);mask:linear-gradient(transparent,#000 50px)}
 
 .page{max-width:1160px;margin:0 auto;padding:110px 0 90px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:80px}
 .index{position:sticky;top:130px;align-self:start;font-size:15px}
@@ -178,8 +179,7 @@ footer{border-top:1px solid var(--line)}
   html{scroll-padding-top:96px}
   .bar{height:64px;top:12px;padding-left:24px;padding-right:10px}
   .hero{display:flex;flex-direction:column-reverse;min-height:0}
-  .pic{padding-top:92px}
-  .pic img{width:min(82%,340px)}
+  .pic{height:clamp(400px,108vw,560px)}
   .say{padding:36px 24px 0;align-self:stretch}
   h1{margin:20px 0 28px}
   .page,.foot{margin:0 24px}
@@ -196,7 +196,7 @@ footer{border-top:1px solid var(--line)}
   body{font-size:10pt;line-height:1.45}
   body::before,.skip,.bar,.index,.pubtools,.pubcount,.btn,main summary::after{display:none}
   .hero{display:flex;min-height:0;justify-content:space-between}.say{padding:0}
-  .pic{background:none;flex:none}.pic img{width:32mm;-webkit-mask:none;mask:none}
+  .pic{background:none;flex:none}.pic img{position:static;width:32mm;height:36mm;-webkit-mask:none;mask:none}
   h1{font-size:18pt;margin-bottom:8pt}.who{font-size:15pt;margin:2pt 0}
   .meta,.pubs li,table,.stats dt,summary h3{font-size:10pt;line-height:1.4}main summary h3{font-weight:600}
   .stats dd{font-size:16pt}.stats div{padding-top:10pt}.stats small,.asof,.n,.tag,.src{font-size:8.5pt}
@@ -222,7 +222,7 @@ footer{border-top:1px solid var(--line)}
     <p class="org">Luleå University of Technology, Sweden · Division of Structural and Fire Engineering</p>
     <a class="btn" href="#publications">See the publications</a>
   </div>
-  <div class="pic"><img src="photo.jpg" alt="Portrait of Gabriel Sas" width="360" height="360" fetchpriority="high"></div>
+  <div class="pic"><picture><source type="image/webp" srcset="portrait-1000.webp 1000w, portrait-2000.webp 2000w" sizes="(max-width:760px) 600px, 1080px"><img src="photo.jpg" alt="Portrait of Gabriel Sas" width="1600" height="1067" fetchpriority="high"></picture></div>
 </header>
 <div class="page">
   <nav class="index" aria-label="Index"><p>Index</p><ul><li><a href="#top">Top</a></li><li><a href="#profile">Profile</a></li><li><a href="#employment">Employment</a></li><li><a href="#education">Education</a></li><li><a href="#awards">Awards and scholarships</a></li><li><a href="#funding">Research funding</a></li><li><a href="#supervision-teaching">Supervision and teaching</a></li><li><a href="#academic">Academic activities</a></li><li><a href="#leadership">Leadership</a></li><li><a href="#consulting">Consulting and engineering practice</a></li><li><a href="#publications">Publications</a></li><li><a href="#contact">Contact</a></li></ul>
